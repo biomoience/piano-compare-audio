@@ -4,7 +4,7 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
-- CC BY-SA 4.0: 69
+- CC BY-SA 4.0: 71
 - CC BY 3.0: 84
 - CC BY-SA 2.0: 44
 - CC BY-SA 3.0: 69
@@ -212,6 +212,8 @@ Each recording keeps its own licence, listed below with its performer and source
 | Erik Satie | Character pieces, Gymnopédie No. 1, No. 1 | Robin Alciatore | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg) | `satie_gymnopedie_1_robin_alciatore_r01.m4a` |
 | Erik Satie | Character pieces, Gnossienne No. 2, No. 2 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_2_(Satie).ogg) | `satie_gnossienne_2_la_pianista_r01.m4a` |
 | Erik Satie | Character pieces, Gnossienne No. 3, No. 3 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_3_(Satie).ogg) | `satie_gnossienne_3_la_pianista_r01.m4a` |
+| Scott Joplin | Waltzes, Bethena, A Concert Waltz | Alfi51 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Bethena-Scott_Joplin.ogg) | `joplin_bethena_alfi51_r01.m4a` |
+| Scott Joplin | Character pieces, Solace, A Mexican Serenade | Constantin Stephan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Joplin-Solace-Stephan.ogg) | `joplin_solace_constantin_stephan_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 2 No. 1, Op. 2 No. 1 | Axel Lange | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Skriabin_Etude_cis-Moll_op.2_No.1.ogg) | `scriabin_etude_op2_1_axel_lange_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 8 No. 12, Op. 8 No. 12 | Awadagin Pratt | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:20091104_Awadagin_Pratt_-_Scriabin,_%C3%89tude_Op._8_No._12.ogg) | `scriabin_etude_op8_12_awadagin_pratt_r01.m4a` |
 | Sergei Rachmaninoff | Preludes, Prelude in C-sharp minor, Op. 3 No. 2, Op. 3 No. 2 | Martin Wörner | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_-_Morceaux_de_fantasie_op._3_No._2_c_sharp_minor.ogg) | `rachmaninoff_prelude_op3_2_martin_worner_r01.m4a` |
