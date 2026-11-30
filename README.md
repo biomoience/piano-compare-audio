@@ -5,9 +5,9 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
 - CC BY-SA 4.0: 68
-- CC BY 3.0: 82
-- CC BY-SA 2.0: 43
-- CC BY-SA 3.0: 67
+- CC BY 3.0: 83
+- CC BY-SA 2.0: 44
+- CC BY-SA 3.0: 68
 - CC0: 98
 - CC BY-SA 2.5: 3
 - Public domain: 133
@@ -98,6 +98,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Wolfgang Amadeus Mozart | Sonata No. 13 · I. Allegro, K. 333 | Brendan Kinsella | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brendan_Kinsella_-_Mozart_-_Sonata_No_13_In_B_Flat_Major_K333_-_I_Allegro.ogg) | `mozart_sonata_13_k333_1_brendan_kinsella_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 13 · III. Allegretto grazioso, K. 333 | Brendan Kinsella | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brendan_Kinsella_-_Mozart_-_Piano_Sonata_in_B-flat_major_III_Allegretto_Grazioso.ogg) | `mozart_sonata_13_k333_3_brendan_kinsella_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 14 · I. Molto allegro, K. 457 | Gianluca Luisi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Internet Archive](https://archive.org/details/AOC8Cs-twin) | `mozart_sonata_14_k457_1_gianluca_luisi_r01.m4a` |
+| Wolfgang Amadeus Mozart | Sonata No. 14 · II. Adagio, K. 457 | Gianluca Luisi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Internet Archive](https://archive.org/download/AOC8Cs-twin/onclassical_luisi_mozart_sonate_14_c-minor_457_2_akg_c-414.ogg) | `mozart_sonata_14_k457_2_gianluca_luisi_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 14 · III. Allegro assai, K. 457 | Gianluca Luisi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Internet Archive](https://archive.org/details/AOC8Cs-twin) | `mozart_sonata_14_k457_3_gianluca_luisi_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 16 · I. Allegro, K. 545 | Musopen | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_sonata_no._16_in_c_major,_k.545_%27sonata_facile%27_-_i._allegro.ogg) | `mozart_sonata_16_k545_1_musopen_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 16 · II. Andante, K. 545 | Jason M. C. Han | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Mozart_C_Sonata_Autumn_2nd.ogg) | `mozart_sonata_16_k545_2_jason_m_c_han_r01.m4a` |
@@ -170,6 +171,8 @@ Each recording keeps its own licence, listed below with its performer and source
 | Franz Schubert | Impromptus, Impromptu No. 1, D 935 No. 1 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._1_in_F_minor,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_1_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 2, D 935 No. 2 | Uninvited Co | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert-D.935-2.ogg) | `schubert_impromptu_d935_2_uninvited_co_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 2, D 935 No. 2 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._2_in_A-flat_major,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_2_chiara_bertoglio_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 3, D 935 No. 3 | Randolph Hokanson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert-_Impromptu_B-flat.ogg) | `schubert_impromptu_d935_3_randolph_hokanson_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 3, D 935 No. 3 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._3_in_B-flat_major,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_3_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 4, D 935 No. 4 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._4_in_F_minor,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_4_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Sonata No. 13 · I. Allegro moderato, D 664 | Paul Pitman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_I._Allegro_moderato_(Paul_Pitman).flac) | `schubert_sonata_13_d664_1_paul_pitman_r01.m4a` |
 | Franz Schubert | Sonata No. 21 · III. Scherzo, D 960 | David H. Porter | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:David_H_Porter_-_Schuberts_Sonata_in_B_Flat_D_960_-_III_Scherzo_Allegro_vivace_con_delicatezza.ogg) | `schubert_sonata_21_d960_3_david_h_porter_r01.m4a` |
