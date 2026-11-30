@@ -4,14 +4,14 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
-- CC BY-SA 4.0: 67
-- CC BY 3.0: 80
-- CC BY-SA 2.0: 42
-- CC BY-SA 3.0: 66
+- CC BY-SA 4.0: 68
+- CC BY 3.0: 82
+- CC BY-SA 2.0: 43
+- CC BY-SA 3.0: 67
 - CC0: 98
 - CC BY-SA 2.5: 3
 - Public domain: 133
-- CC BY 4.0: 33
+- CC BY 4.0: 34
 - CC BY 2.5: 2
 
 | Composer | Work | Performer | Licence | Source | File |
@@ -163,7 +163,11 @@ Each recording keeps its own licence, listed below with its performer and source
 | Franz Schubert | Impromptus, Impromptu No. 1, D 899 No. 1 | Randolph Hokanson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert_Impromptu_1_Cmin.ogg) | `schubert_impromptu_d899_1_randolph_hokanson_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 1, D 899 No. 1 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._1_in_C_minor,_D.899_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d899_1_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 2, D 899 No. 2 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._2_in_E-flat_major,_D.899_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d899_2_chiara_bertoglio_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 3, D 899 No. 3 | Mark Gasser | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert_Gb_Impromptu_Mark_Gasser_(Live).ogg) | `schubert_impromptu_d899_3_mark_gasser_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 3, D 899 No. 3 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._3_in_G-flat_major,_D.899_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d899_3_chiara_bertoglio_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 3, D 899 No. 3 | Andriy Bondarenko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert_Gb_Impromptu_Andriy_Bondarenko_(Live).ogg) | `schubert_impromptu_d899_3_andriy_bondarenko_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 4, D 899 No. 4 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._4_in_A-flat_major,_D.899_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d899_4_chiara_bertoglio_r01.m4a` |
+| Franz Schubert | Impromptus, Impromptu No. 1, D 935 No. 1 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._1_in_F_minor,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_1_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 2, D 935 No. 2 | Uninvited Co | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert-D.935-2.ogg) | `schubert_impromptu_d935_2_uninvited_co_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 2, D 935 No. 2 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._2_in_A-flat_major,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_2_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Impromptus, Impromptu No. 4, D 935 No. 4 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._4_in_F_minor,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_4_chiara_bertoglio_r01.m4a` |
@@ -184,6 +188,8 @@ Each recording keeps its own licence, listed below with its performer and source
 | Johannes Brahms | Character pieces, Rhapsody, Op. 79 No. 1, Op. 79 No. 1 | Muriel Nguyen Xuan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Brahms-rhapsody-opus79-1.ogg) | `brahms_rhapsody_op79_1_muriel_nguyen_xuan_r01.m4a` |
 | Johannes Brahms | Character pieces, Intermezzo, Op. 116 No. 4, Op. 116 No. 4 | Paul Cantrell | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brahms_Intermezzo_116-4.ogg) | `brahms_intermezzo_op116_4_paul_cantrell_r01.m4a` |
 | Johannes Brahms | Character pieces, Intermezzo, Op. 118 No. 2, Op. 118 No. 2 | eldüendesüarez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brahms_-_Intermezzo_in_A_Op-118_No-2_(Piano_Performance_by_eld%C3%BCendes%C3%BCarez).wav) | `brahms_intermezzo_op118_2_eldueendesuearez_r01.m4a` |
+| Johannes Brahms | Waltzes, Waltz, Op. 39 No. 15, Op. 39 No. 15 | Martha Goldstein | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brahms-waltz15.ogg) | `brahms_waltz_op39_15_martha_goldstein_r01.m4a` |
+| Edvard Grieg | Character pieces, Lyric Pieces, Op. 65 No. 6 · Wedding Day at Troldhaugen, Op. 65 No. 6 | Harald Vetter | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Edvard-Grieg-Lyric-Pieces-Op-65_-No-6-Wedding-Day-at-Troldhaugen.ogg) | `grieg_wedding_day_troldhaugen_harald_vetter_r01.m4a` |
 | Edvard Grieg | Character pieces, Lyric Pieces, Op. 12 No. 5 · Folk Song, Op. 12 No. 5 | Constantin Stephan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grieg,_Folkevise_Op_12_No_5.ogg) | `grieg_lyric_piece_op12_5_constantin_stephan_r01.m4a` |
 | Claude Debussy | Character pieces, Suite bergamasque No. 3 · Clair de lune, L. 82 No. 3 | Laurens Goedhart | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg) | `debussy_clair_de_lune_laurens_goedhart_r01.m4a` |
 | Claude Debussy | Character pieces, Suite bergamasque No. 3 · Clair de lune, L. 82 No. 3 | Jason M. C. Han | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Moonlight_-_Clair_de_Lune_(As_the_rememberance_of_Sir_Debussy.ogg) | `debussy_clair_de_lune_jason_m_c_han_r01.m4a` |
