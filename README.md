@@ -8,7 +8,7 @@ Each recording keeps its own licence, listed below with its performer and source
 - CC BY 3.0: 80
 - CC BY-SA 2.0: 42
 - CC BY-SA 3.0: 66
-- CC0: 97
+- CC0: 98
 - CC BY-SA 2.5: 3
 - Public domain: 133
 - CC BY 4.0: 33
@@ -403,6 +403,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Frédéric Chopin | Waltz No. 2, Op. 34 No. 1 | Greg Niemczuk | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:F._Chopin_-_Waltz_A_flat_major_Op.34_no._1_-_Greg_Niemczuk_rehearsal.ogg) | `chopin_waltz_02_op34_1_greg_niemczuk_r01.m4a` |
 | Frédéric Chopin | Waltz No. 3, Op. 34 No. 2 | Olga Gurevich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._3_in_A_minor,_Op._34_No._2_(Olga_Gurevich).flac) | `chopin_waltz_03_op34_2_olga_gurevich_r01.m4a` |
 | Frédéric Chopin | Waltz No. 4, Op. 34 No. 3 | Olga Gurevich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._4_in_F_major,_Op._34_No._3_(Olga_Gurevich).flac) | `chopin_waltz_04_op34_3_olga_gurevich_r01.m4a` |
+| Frédéric Chopin | Waltz No. 4, Op. 34 No. 3 | Luke Faulkner | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_op._34_no_3.ogg) | `chopin_waltz_04_op34_3_luke_faulkner_r02.m4a` |
 | Frédéric Chopin | Waltz No. 5, Op. 42 | Olga Gurevich | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._5_in_A-flat_major,_Op._42_(Olga_Gurevich).flac) | `chopin_waltz_05_op42_olga_gurevich_r01.m4a` |
 | Frédéric Chopin | Waltz No. 6, Op. 64 No. 1 | eldüendesüarez | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_in_D-flat_Op-64_No-1_(Minute)_(Piano_Performance_by_eld%C3%BCendes%C3%BCarez).wav) | `chopin_waltz_06_op64_1_elduendesuarez_r01.m4a` |
 | Frédéric Chopin | Waltz No. 6, Op. 64 No. 1 | Muriel Nguyen Xuan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Chopin-valse-opus64-1.ogg) | `chopin_waltz_06_op64_1_muriel_nguyen_xuan_r01.m4a` |
