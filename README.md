@@ -10,7 +10,7 @@ Each recording keeps its own licence, listed below with its performer and source
 - CC BY-SA 3.0: 69
 - CC0: 98
 - CC BY-SA 2.5: 3
-- Public domain: 134
+- Public domain: 136
 - CC BY 4.0: 34
 - CC BY 2.5: 2
 
@@ -208,7 +208,9 @@ Each recording keeps its own licence, listed below with its performer and source
 | Claude Debussy | Character pieces, Pour le piano No. 2 · Sarabande, L. 95 No. 2 | La Pianista | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Debussy_-_Sarabande_from_Pour_le_piano.ogg) | `debussy_pour_le_piano_2_la_pianista_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 9 · Hommage à S. Pickwick Esq. P.P.M.P.C., L. 123 No. 9 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_II_Livre_Prelude_IX..._(...Hommage_%C3%A0_S._Pickwick_Esq._P.P.M.P.C.)_-_Patrizia_Prati.ogg) | `debussy_preludes2_09_patrizia_prati_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 12 · Feux d'artifice, L. 123 No. 12 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Prelude_XII_(...Feux_d%C2%B4artifice)_Deuxi%C3%A8me_livre_-_Patrizia_Prati.ogg) | `debussy_preludes2_12_patrizia_prati_r01.m4a` |
+| Erik Satie | Character pieces, Gnossienne No. 1, No. 1 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Satie_-_Gnossienne_1.ogg) | `satie_gnossienne_1_la_pianista_r01.m4a` |
 | Erik Satie | Character pieces, Gymnopédie No. 1, No. 1 | Robin Alciatore | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg) | `satie_gymnopedie_1_robin_alciatore_r01.m4a` |
+| Erik Satie | Character pieces, Gnossienne No. 2, No. 2 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_2_(Satie).ogg) | `satie_gnossienne_2_la_pianista_r01.m4a` |
 | Erik Satie | Character pieces, Gnossienne No. 3, No. 3 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_3_(Satie).ogg) | `satie_gnossienne_3_la_pianista_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 2 No. 1, Op. 2 No. 1 | Axel Lange | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Skriabin_Etude_cis-Moll_op.2_No.1.ogg) | `scriabin_etude_op2_1_axel_lange_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 8 No. 12, Op. 8 No. 12 | Awadagin Pratt | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:20091104_Awadagin_Pratt_-_Scriabin,_%C3%89tude_Op._8_No._12.ogg) | `scriabin_etude_op8_12_awadagin_pratt_r01.m4a` |
