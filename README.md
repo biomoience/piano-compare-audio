@@ -4,13 +4,13 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
-- CC BY-SA 4.0: 61
-- CC BY 3.0: 79
-- CC BY-SA 2.0: 40
+- CC BY-SA 4.0: 64
+- CC BY 3.0: 80
+- CC BY-SA 2.0: 42
 - CC BY-SA 3.0: 65
 - CC0: 95
 - CC BY-SA 2.5: 3
-- Public domain: 129
+- Public domain: 130
 - CC BY 4.0: 33
 - CC BY 2.5: 2
 
@@ -84,6 +84,9 @@ Each recording keeps its own licence, listed below with its performer and source
 | Johann Sebastian Bach | The Well-Tempered Clavier I, Fugue No. 23, BWV 868 | Raymond Smullyan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:JSBachPrelude_and_Fugue_B_Major_-_WTC_book_1.ogg#fugue) | `bach_wtc1_23_2_fugue_raymond_smullyan_r01.m4a` |
 | Johann Sebastian Bach | The Well-Tempered Clavier I, Prelude No. 24, BWV 869 | Kimiko Ishizaka | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach-_Well-Tempered_Clavier,_Book_1_-_47_Prelude_No._24_in_B_minor,_BWV_869.flac) | `bach_wtc1_24_1_prelude_kimiko_ishizaka_r01.m4a` |
 | Johann Sebastian Bach | The Well-Tempered Clavier I, Fugue No. 24, BWV 869 | Kimiko Ishizaka | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach-_Well-Tempered_Clavier,_Book_1_-_48_Fugue_No._24_in_B_minor,_BWV_869.flac) | `bach_wtc1_24_2_fugue_kimiko_ishizaka_r01.m4a` |
+| Domenico Scarlatti | Sonata in B minor, K. 27, K 27 | Raymond Smullyan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Scarlatti_Sonata_B_Minor_K27.ogg) | `scarlatti_sonata_k27_raymond_smullyan_r01.m4a` |
+| Domenico Scarlatti | Sonata in C major, K. 159, K 159 | Veronica van der Knaap | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:D-Scarlatti-Sonata-K159-C.ogg) | `scarlatti_sonata_k159_veronica_van_der_knaap_r01.m4a` |
+| Domenico Scarlatti | Sonata in E major, K. 531, K 531 | Raymond Smullyan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Scarlatti_Sonata_E_Major_K531.ogg) | `scarlatti_sonata_k531_raymond_smullyan_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 8 · I. Allegro maestoso, K. 310 | Randolph Hokanson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Mozart_Piano_Sonata_Amin1.ogg) | `mozart_sonata_08_k310_1_randolph_hokanson_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 10 · I. Allegro moderato, K. 330 | Gianluca Luisi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Internet Archive](https://archive.org/details/AOC8Cs-twin) | `mozart_sonata_10_k330_1_gianluca_luisi_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 10 · II. Andante cantabile, K. 330 | Gianluca Luisi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Internet Archive](https://archive.org/details/AOC8Cs-twin) | `mozart_sonata_10_k330_2_gianluca_luisi_r01.m4a` |
@@ -163,6 +166,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Franz Schubert | Impromptus, Impromptu No. 4, D 935 No. 4 | Chiara Bertoglio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Schubert%27s_Impromptu_no._4_in_F_minor,_D.935_-_Chiara_Bertoglio.ogg) | `schubert_impromptu_d935_4_chiara_bertoglio_r01.m4a` |
 | Franz Schubert | Sonata No. 13 · I. Allegro moderato, D 664 | Paul Pitman | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Schubert_-_Piano_Sonata_No._13_in_A_major,_D664_-_I._Allegro_moderato_(Paul_Pitman).flac) | `schubert_sonata_13_d664_1_paul_pitman_r01.m4a` |
 | Franz Schubert | Sonata No. 21 · III. Scherzo, D 960 | David H. Porter | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Commons](https://commons.wikimedia.org/wiki/File:David_H_Porter_-_Schuberts_Sonata_in_B_Flat_D_960_-_III_Scherzo_Allegro_vivace_con_delicatezza.ogg) | `schubert_sonata_21_d960_3_david_h_porter_r01.m4a` |
+| Franz Schubert | Sonata No. 21 · III. Scherzo, D 960 | Veronica van der Knaap | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:F._Schubert_(1797-1828)_Sonata_in_B_flat_major_D_960.ogg) | `schubert_sonata_21_d960_3_veronica_van_der_knaap_r02.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 19b No. 1 · Sweet Remembrance, Op. 19b No. 1 | FAE Piano cafe | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:FAE_Piano_cafe_-_Mendelssohn%27s_Songs_Without_Words,_Book_1,_Op._19b,_No._1,_Andante_con_moto,_MWV_U_86.ogg) | `mendelssohn_song_without_words_op19b_1_fae_piano_cafe_r01.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 19b No. 6 · Venetian Gondola Song, Op. 19b No. 6 | FAE Piano cafe | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:FAE_Piano_cafe_-_Mendelssohn%27s_Songs_Without_Words,_Book_1,_Op._19b,_No._6,_Andante_sostenuto_(Venetian_Boat_Song_No._1),_MWV_U_78.ogg) | `mendelssohn_song_without_words_op19b_6_fae_piano_cafe_r01.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 67 No. 2 · Lost Illusions, Op. 67 No. 2 | Takashi Sato | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Takashi_Sato_-_Mendelssohn%27s_Songs_Without_Words,_Book_6,_Op._67,_No._2,_Allegro_leggiero,_MWV_U_145.ogg) | `mendelssohn_song_without_words_op67_2_takashi_sato_r01.m4a` |
@@ -173,6 +177,9 @@ Each recording keeps its own licence, listed below with its performer and source
 | Robert Schumann | Character pieces, Scenes from Childhood No. 11 · Frightening, Op. 15 No. 11 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_11_gregory_tait_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 12 · Child Falling Asleep, Op. 15 No. 12 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_12_gregory_tait_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 13 · The Poet Speaks, Op. 15 No. 13 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_13_gregory_tait_r01.m4a` |
+| Franz Liszt | Character pieces, Consolation No. 4, S 172 No. 4 | Constantin Stephan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Liszt-ConsolationNo4.ogg) | `liszt_consolation_4_constantin_stephan_r01.m4a` |
+| Johannes Brahms | Character pieces, Rhapsody, Op. 79 No. 1, Op. 79 No. 1 | Muriel Nguyen Xuan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Brahms-rhapsody-opus79-1.ogg) | `brahms_rhapsody_op79_1_muriel_nguyen_xuan_r01.m4a` |
+| Johannes Brahms | Character pieces, Intermezzo, Op. 116 No. 4, Op. 116 No. 4 | Paul Cantrell | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brahms_Intermezzo_116-4.ogg) | `brahms_intermezzo_op116_4_paul_cantrell_r01.m4a` |
 | Edvard Grieg | Character pieces, Lyric Pieces, Op. 12 No. 5 · Folk Song, Op. 12 No. 5 | Constantin Stephan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Grieg,_Folkevise_Op_12_No_5.ogg) | `grieg_lyric_piece_op12_5_constantin_stephan_r01.m4a` |
 | Claude Debussy | Character pieces, Suite bergamasque No. 3 · Clair de lune, L. 82 No. 3 | Laurens Goedhart | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg) | `debussy_clair_de_lune_laurens_goedhart_r01.m4a` |
 | Claude Debussy | Character pieces, Suite bergamasque No. 3 · Clair de lune, L. 82 No. 3 | Jason M. C. Han | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Moonlight_-_Clair_de_Lune_(As_the_rememberance_of_Sir_Debussy.ogg) | `debussy_clair_de_lune_jason_m_c_han_r01.m4a` |
