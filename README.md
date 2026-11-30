@@ -4,13 +4,13 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
-- CC BY-SA 4.0: 64
+- CC BY-SA 4.0: 65
 - CC BY 3.0: 80
 - CC BY-SA 2.0: 42
-- CC BY-SA 3.0: 65
+- CC BY-SA 3.0: 66
 - CC0: 95
 - CC BY-SA 2.5: 3
-- Public domain: 130
+- Public domain: 133
 - CC BY 4.0: 33
 - CC BY 2.5: 2
 
@@ -85,6 +85,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Johann Sebastian Bach | The Well-Tempered Clavier I, Prelude No. 24, BWV 869 | Kimiko Ishizaka | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach-_Well-Tempered_Clavier,_Book_1_-_47_Prelude_No._24_in_B_minor,_BWV_869.flac) | `bach_wtc1_24_1_prelude_kimiko_ishizaka_r01.m4a` |
 | Johann Sebastian Bach | The Well-Tempered Clavier I, Fugue No. 24, BWV 869 | Kimiko Ishizaka | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Kimiko_Ishizaka_-_Bach-_Well-Tempered_Clavier,_Book_1_-_48_Fugue_No._24_in_B_minor,_BWV_869.flac) | `bach_wtc1_24_2_fugue_kimiko_ishizaka_r01.m4a` |
 | Domenico Scarlatti | Sonata in B minor, K. 27, K 27 | Raymond Smullyan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Scarlatti_Sonata_B_Minor_K27.ogg) | `scarlatti_sonata_k27_raymond_smullyan_r01.m4a` |
+| Domenico Scarlatti | Sonata in D minor, K. 32 · Aria, K 32 | AugusteBlanqui | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Domenico_Scarlatti,_Sonata_in_D_minor,_K.32.wav) | `scarlatti_sonata_k32_augusteblanqui_r01.m4a` |
 | Domenico Scarlatti | Sonata in C major, K. 159, K 159 | Veronica van der Knaap | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:D-Scarlatti-Sonata-K159-C.ogg) | `scarlatti_sonata_k159_veronica_van_der_knaap_r01.m4a` |
 | Domenico Scarlatti | Sonata in E major, K. 531, K 531 | Raymond Smullyan | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Scarlatti_Sonata_E_Major_K531.ogg) | `scarlatti_sonata_k531_raymond_smullyan_r01.m4a` |
 | Wolfgang Amadeus Mozart | Sonata No. 8 · I. Allegro maestoso, K. 310 | Randolph Hokanson | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Mozart_Piano_Sonata_Amin1.ogg) | `mozart_sonata_08_k310_1_randolph_hokanson_r01.m4a` |
@@ -193,6 +194,10 @@ Each recording keeps its own licence, listed below with its performer and source
 | Claude Debussy | Character pieces, Pour le piano No. 2 · Sarabande, L. 95 No. 2 | La Pianista | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Debussy_-_Sarabande_from_Pour_le_piano.ogg) | `debussy_pour_le_piano_2_la_pianista_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 9 · Hommage à S. Pickwick Esq. P.P.M.P.C., L. 123 No. 9 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_II_Livre_Prelude_IX..._(...Hommage_%C3%A0_S._Pickwick_Esq._P.P.M.P.C.)_-_Patrizia_Prati.ogg) | `debussy_preludes2_09_patrizia_prati_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 12 · Feux d'artifice, L. 123 No. 12 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Prelude_XII_(...Feux_d%C2%B4artifice)_Deuxi%C3%A8me_livre_-_Patrizia_Prati.ogg) | `debussy_preludes2_12_patrizia_prati_r01.m4a` |
+| Erik Satie | Character pieces, Gnossienne No. 3, No. 3 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_3_(Satie).ogg) | `satie_gnossienne_3_la_pianista_r01.m4a` |
+| Alexander Scriabin | Études, Étude, Op. 2 No. 1, Op. 2 No. 1 | Axel Lange | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Skriabin_Etude_cis-Moll_op.2_No.1.ogg) | `scriabin_etude_op2_1_axel_lange_r01.m4a` |
+| Alexander Scriabin | Études, Étude, Op. 8 No. 12, Op. 8 No. 12 | Awadagin Pratt | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:20091104_Awadagin_Pratt_-_Scriabin,_%C3%89tude_Op._8_No._12.ogg) | `scriabin_etude_op8_12_awadagin_pratt_r01.m4a` |
+| Sergei Rachmaninoff | Preludes, Prelude, Op. 32 No. 10, Op. 32 No. 10 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Rachmaninoff_Prelude_in_B_Minor,_Op._32,_No._10.oga) | `rachmaninoff_prelude_op32_10_la_pianista_r01.m4a` |
 | Frédéric Chopin | Ballade No. 1, Op. 23 | Eunmi Ko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Fryderyk_Chopin_-_Ballade_n.1_-_Eunmi_Ko.ogg) | `chopin_ballade_01_op23_eunmi_ko_r01.m4a` |
 | Frédéric Chopin | Ballade No. 1, Op. 23 | Frank Lévy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Ballade_No._1_in_G_minor,_Op._23_(Frank_Levy).flac) | `chopin_ballade_01_op23_frank_levy_r01.m4a` |
 | Frédéric Chopin | Ballade No. 2, Op. 38 | Frank Lévy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Ballade_No._2_in_F_major,_Op._38_(Frank_Levy).flac) | `chopin_ballade_02_op38_frank_levy_r01.m4a` |
