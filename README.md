@@ -4,13 +4,13 @@ Freely licensed piano recordings, served to the Piano Compare app. Each file is 
 
 Each recording keeps its own licence, listed below with its performer and source page. Public-domain and CC0 recordings carry no conditions. CC BY-SA recordings may be shared and adapted with credit to the performer and a link to the licence. Adaptations must be shared under the same licence.
 
-- CC BY-SA 4.0: 68
-- CC BY 3.0: 83
+- CC BY-SA 4.0: 69
+- CC BY 3.0: 84
 - CC BY-SA 2.0: 44
-- CC BY-SA 3.0: 68
+- CC BY-SA 3.0: 69
 - CC0: 98
 - CC BY-SA 2.5: 3
-- Public domain: 133
+- Public domain: 134
 - CC BY 4.0: 34
 - CC BY 2.5: 2
 
@@ -179,6 +179,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Franz Schubert | Sonata No. 21 · III. Scherzo, D 960 | Veronica van der Knaap | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:F._Schubert_(1797-1828)_Sonata_in_B_flat_major_D_960.ogg) | `schubert_sonata_21_d960_3_veronica_van_der_knaap_r02.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 19b No. 1 · Sweet Remembrance, Op. 19b No. 1 | FAE Piano cafe | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:FAE_Piano_cafe_-_Mendelssohn%27s_Songs_Without_Words,_Book_1,_Op._19b,_No._1,_Andante_con_moto,_MWV_U_86.ogg) | `mendelssohn_song_without_words_op19b_1_fae_piano_cafe_r01.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 19b No. 6 · Venetian Gondola Song, Op. 19b No. 6 | FAE Piano cafe | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:FAE_Piano_cafe_-_Mendelssohn%27s_Songs_Without_Words,_Book_1,_Op._19b,_No._6,_Andante_sostenuto_(Venetian_Boat_Song_No._1),_MWV_U_78.ogg) | `mendelssohn_song_without_words_op19b_6_fae_piano_cafe_r01.m4a` |
+| Felix Mendelssohn | Character pieces, Songs without Words, Op. 30 No. 6 · Venetian Gondola Song, Op. 30 No. 6 | FAE Piano cafe | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:FAE_Piano_cafe_-_Mendelssohn%27s_Songs_Without_Words,_Book_2,_Op._30,_No._6,_Allegretto_tranquillo_(Venetian_Boat_Song_No._2),_MWV_U_110.ogg) | `mendelssohn_song_without_words_op30_6_fae_piano_cafe_r01.m4a` |
 | Felix Mendelssohn | Character pieces, Songs without Words, Op. 67 No. 2 · Lost Illusions, Op. 67 No. 2 | Takashi Sato | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Takashi_Sato_-_Mendelssohn%27s_Songs_Without_Words,_Book_6,_Op._67,_No._2,_Allegro_leggiero,_MWV_U_145.ogg) | `mendelssohn_song_without_words_op67_2_takashi_sato_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 1 · Of Foreign Lands and Peoples, Op. 15 No. 1 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_01_gregory_tait_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 3 · Blind Man's Buff, Op. 15 No. 3 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_03_gregory_tait_r01.m4a` |
@@ -187,6 +188,7 @@ Each recording keeps its own licence, listed below with its performer and source
 | Robert Schumann | Character pieces, Scenes from Childhood No. 11 · Frightening, Op. 15 No. 11 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_11_gregory_tait_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 12 · Child Falling Asleep, Op. 15 No. 12 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_12_gregory_tait_r01.m4a` |
 | Robert Schumann | Character pieces, Scenes from Childhood No. 13 · The Poet Speaks, Op. 15 No. 13 | Gregory Tait | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [Internet Archive](https://archive.org/details/schumann-kinderszenen-op.-15) | `schumann_kinderszenen_13_gregory_tait_r01.m4a` |
+| Robert Schumann | Character pieces, Romance, Op. 28 No. 2, Op. 28 No. 2 | Ivan Ilić | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Ivan_Ili%C4%87-schumann_28.2.ogg) | `schumann_romanze_op28_2_ivan_ilic_r01.m4a` |
 | Franz Liszt | Character pieces, Consolation No. 4, S 172 No. 4 | Constantin Stephan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Liszt-ConsolationNo4.ogg) | `liszt_consolation_4_constantin_stephan_r01.m4a` |
 | Johannes Brahms | Character pieces, Rhapsody, Op. 79 No. 1, Op. 79 No. 1 | Muriel Nguyen Xuan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Muriel-Nguyen-Xuan-Brahms-rhapsody-opus79-1.ogg) | `brahms_rhapsody_op79_1_muriel_nguyen_xuan_r01.m4a` |
 | Johannes Brahms | Character pieces, Intermezzo, Op. 116 No. 4, Op. 116 No. 4 | Paul Cantrell | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Brahms_Intermezzo_116-4.ogg) | `brahms_intermezzo_op116_4_paul_cantrell_r01.m4a` |
@@ -206,10 +208,12 @@ Each recording keeps its own licence, listed below with its performer and source
 | Claude Debussy | Character pieces, Pour le piano No. 2 · Sarabande, L. 95 No. 2 | La Pianista | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Debussy_-_Sarabande_from_Pour_le_piano.ogg) | `debussy_pour_le_piano_2_la_pianista_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 9 · Hommage à S. Pickwick Esq. P.P.M.P.C., L. 123 No. 9 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_II_Livre_Prelude_IX..._(...Hommage_%C3%A0_S._Pickwick_Esq._P.P.M.P.C.)_-_Patrizia_Prati.ogg) | `debussy_preludes2_09_patrizia_prati_r01.m4a` |
 | Claude Debussy | Preludes, Préludes Book 2 No. 12 · Feux d'artifice, L. 123 No. 12 | Patrizia Prati | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Prelude_XII_(...Feux_d%C2%B4artifice)_Deuxi%C3%A8me_livre_-_Patrizia_Prati.ogg) | `debussy_preludes2_12_patrizia_prati_r01.m4a` |
+| Erik Satie | Character pieces, Gymnopédie No. 1, No. 1 | Robin Alciatore | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg) | `satie_gymnopedie_1_robin_alciatore_r01.m4a` |
 | Erik Satie | Character pieces, Gnossienne No. 3, No. 3 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Gnossienne_3_(Satie).ogg) | `satie_gnossienne_3_la_pianista_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 2 No. 1, Op. 2 No. 1 | Axel Lange | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Skriabin_Etude_cis-Moll_op.2_No.1.ogg) | `scriabin_etude_op2_1_axel_lange_r01.m4a` |
 | Alexander Scriabin | Études, Étude, Op. 8 No. 12, Op. 8 No. 12 | Awadagin Pratt | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:20091104_Awadagin_Pratt_-_Scriabin,_%C3%89tude_Op._8_No._12.ogg) | `scriabin_etude_op8_12_awadagin_pratt_r01.m4a` |
 | Sergei Rachmaninoff | Preludes, Prelude in C-sharp minor, Op. 3 No. 2, Op. 3 No. 2 | Martin Wörner | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_-_Morceaux_de_fantasie_op._3_No._2_c_sharp_minor.ogg) | `rachmaninoff_prelude_op3_2_martin_worner_r01.m4a` |
+| Sergei Rachmaninoff | Preludes, Prelude in E-flat major, Op. 23 No. 6, Op. 23 No. 6 | Giorgi Latso | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Rachmaninof_Prelude_E_flat.ogg) | `rachmaninoff_prelude_op23_6_giorgi_latso_r01.m4a` |
 | Sergei Rachmaninoff | Preludes, Prelude, Op. 32 No. 10, Op. 32 No. 10 | La Pianista | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Rachmaninoff_Prelude_in_B_Minor,_Op._32,_No._10.oga) | `rachmaninoff_prelude_op32_10_la_pianista_r01.m4a` |
 | Frédéric Chopin | Ballade No. 1, Op. 23 | Eunmi Ko | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Commons](https://commons.wikimedia.org/wiki/File:Fryderyk_Chopin_-_Ballade_n.1_-_Eunmi_Ko.ogg) | `chopin_ballade_01_op23_eunmi_ko_r01.m4a` |
 | Frédéric Chopin | Ballade No. 1, Op. 23 | Frank Lévy | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Chopin_-_Ballade_No._1_in_G_minor,_Op._23_(Frank_Levy).flac) | `chopin_ballade_01_op23_frank_levy_r01.m4a` |
