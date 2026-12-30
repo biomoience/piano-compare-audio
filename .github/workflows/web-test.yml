@@ -1,0 +1,37 @@
+# Test version of the web app on GitHub Pages: the app from release "web-test" (site.zip)
+# plus the recordings and score packs named in its media.txt. Started by hand only.
+name: Web test
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          gh release download web-test --pattern site.zip
+          mkdir -p site/audio site/scores && unzip -q site.zip -d site
+          for r in audio-v1 scores-v1 scores-v2; do
+            args=(); while IFS=$'\t' read -r rel f; do [ "$rel" = "$r" ] && args+=(--pattern "$f"); done < site/media.txt
+            [ ${#args[@]} -gt 0 ] || continue
+            d=site/scores; [ "$r" = audio-v1 ] && d=site/audio
+            gh release download "$r" "${args[@]}" --dir "$d"
+          done
+          test "$(ls site/audio site/scores | grep -c '\.')" = "$(grep -c . site/media.txt)"
+          mb=$(du -sm site | cut -f1); echo "$mb MB"; test "$mb" -le 980
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: d
+        uses: actions/deploy-pages@v4
