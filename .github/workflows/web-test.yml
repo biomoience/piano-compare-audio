@@ -19,6 +19,9 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
+      - uses: actions/checkout@v5
+        with:
+          path: repo
       - run: |
           gh release download web-test --pattern site.zip
           mkdir -p site/audio site/scores && unzip -q site.zip -d site
@@ -29,6 +32,7 @@ jobs:
             gh release download "$r" "${args[@]}" --dir "$d"
           done
           test "$(ls site/audio site/scores | grep -c '\.')" = "$(grep -c . site/media.txt)"
+          cp repo/privacy/*.html site/ # the privacy policy both stores link to
           mb=$(du -sm site | cut -f1); echo "$mb MB"; test "$mb" -le 980
       - uses: actions/upload-pages-artifact@v4
         with:
